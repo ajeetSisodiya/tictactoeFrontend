@@ -1,0 +1,14 @@
+/* Cell.css */
+.cell {
+    width: 100px;
+    height: 100px;
+    font-size: 2rem;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    transition: background-color 0.2s ease;
+}
+
+.cell:hover {
+    background-color: #e0e0e0;
+}
